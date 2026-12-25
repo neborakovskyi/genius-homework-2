@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Beauty Zone — косметологічна клініка у Києві. Професійний догляд за шкірою обличчя та тіла.">
+  <title>Beauty Zone — косметологічна клініка</title>
+  <link rel="preload" href="./fonts/roboto-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/play-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__container">
+      <a class="logo header__logo" href="./index.html" aria-label="Beauty Zone — на головну">Beauty Zone</a>
+
+      <nav class="header__nav" aria-label="Головне меню">
+        <ul class="header__nav-list">
+          <li><a class="header__nav-link header__nav-link--active" href="#about">Про нас</a></li>
+          <li><a class="header__nav-link" href="#why-us">Чому ми</a></li>
+          <li><a class="header__nav-link" href="#procedures">Наші процедури</a></li>
+          <li><a class="header__nav-link" href="#contacts">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <ul class="header__socials">
+        <li>
+          <a class="header__social-link" href="tel:+380960000007" aria-label="Зателефонувати">
+            <svg width="32" height="32">
+              <use href="./images/icons.svg#icon-phone"></use>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a class="header__social-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"
+            aria-label="Facebook">
+            <svg width="32" height="32" aria-hidden="true" focusable="false">
+              <use href="./images/icons.svg#icon-facebook"></use>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a class="header__social-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram">
+            <svg width="32" height="32" aria-hidden="true" focusable="false">
+              <use href="./images/icons.svg#icon-instagram"></use>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__media">
+        <img class="hero__image" src="./images/hero.jpg" alt="Косметологиня проводить процедуру догляду за обличчям"
+          width="1152" height="768">
+      </div>
+
+      <div class="container">
+        <div class="hero__content">
+          <p class="hero__subtitle">Косметологічна клініка</p>
+          <h1 class="hero__title">Beauty Zone</h1>
+          <button class="button hero__button modal-btn-open" type="button">Замовити дзвінок</button>
+          <p class="hero__caption">Запишись та отримай безкоштовну консультацію нашого косметолога</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about__container">
+        <div class="about__content">
+          <h2 class="section-title about__title">
+            Перевтілюйтесь в <span class="section-title__accent">Beauty Zone!</span>
+          </h2>
+          <p class="about__text">
+            Наша косметологічна клініка пропонує вам професійні послуги з догляду за шкірою обличчя та тіла.
+          </p>
+          <p class="about__text">
+            B <strong class="about__text-accent">Beauty Zone</strong> ми гарантуємо найвищі стандарти якості та
+            приємний сервіс. Наші косметологічні процедури та препарати допоможуть вам підтримувати свою красу та
+            молодість. З нами краса назавжди!
+          </p>
+        </div>
+
+        <div class="about__images">
+          <img class="about__image about__image--top" src="./images/about-1.jpg"
+            srcset="./images/about-1.jpg 1x, ./images/about-1@2x.jpg 2x"
+            alt="Обличчя клієнтки до процедури контурної пластики" width="327" height="327" loading="lazy">
+          <img class="about__image about__image--bottom" src="./images/about-2.jpg"
+            srcset="./images/about-2.jpg 1x, ./images/about-2@2x.jpg 2x"
+            alt="Обличчя клієнтки після процедури контурної пластики" width="327" height="328" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="why-us" id="why-us">
+      <div class="container why-us__container">
+        <h2 class="section-title section-title--centered">
+          <span class="section-title__line">Чому люди</span>
+          <span class="section-title__line section-title__accent">обирають нас</span>
+        </h2>
+
+        <ul class="why-us__list">
+          <li class="why-us__card">
+            <svg class="why-us__icon" aria-hidden="true" focusable="false">
+              <use href="./images/icons.svg#icon-education"></use>
+            </svg>
+            <p class="why-us__text">Всі наші косметологи мають вищу медичну освіту та стаж роботи від 5 років</p>
+          </li>
+          <li class="why-us__card">
+            <svg class="why-us__icon" aria-hidden="true" focusable="false">
+              <use href="./images/icons.svg#icon-cosmetics"></use>
+            </svg>
+            <p class="why-us__text">Використовуємо тільки професійне обладнання та косметику, перевірену часом</p>
+          </li>
+          <li class="why-us__card">
+            <svg class="why-us__icon" aria-hidden="true" focusable="false">
+              <use href="./images/icons.svg#icon-crown"></use>
+            </svg>
+            <p class="why-us__text">Наша мета - підкреслити переваги та приховати недоліки, а не переробити</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="procedures" id="procedures">
+      <div class="container procedures__container">
+        <h2 class="section-title section-title--centered">
+          Наші <span class="section-title__accent">процедури</span>
+        </h2>
+
+        <div class="procedures__slider">
+          <button class="procedures__arrow" type="button" aria-label="Попередня процедура">
+            <svg width="44" height="44" aria-hidden="true" focusable="false">
+              <use href="./images/icons.svg#icon-arrow-left"></use>
+            </svg>
+          </button>
+
+          <ul class="procedures__list">
+            <li class="procedure-card">
+              <img class="procedure-card__image" src="./images/procedure-masks.jpg"
+                srcset="./images/procedure-masks.jpg 1x, ./images/procedure-masks@2x.jpg 2x"
+                alt="Нанесення косметичної маски на обличчя" width="344" height="456" loading="lazy">
+              <h3 class="procedure-card__title">Маски для обличчя</h3>
+            </li>
+            <li class="procedure-card">
+              <img class="procedure-card__image" src="./images/procedure-injections.jpg"
+                srcset="./images/procedure-injections.jpg 1x, ./images/procedure-injections@2x.jpg 2x"
+                alt="Косметолог виконує ін'єкцію в ділянку брів" width="344" height="456" loading="lazy">
+              <h3 class="procedure-card__title">Ін'єкції для обличчя</h3>
+            </li>
+            <li class="procedure-card">
+              <img class="procedure-card__image" src="./images/procedure-cleaning.jpg"
+                srcset="./images/procedure-cleaning.jpg 1x, ./images/procedure-cleaning@2x.jpg 2x"
+                alt="Ультразвукове очищення шкіри обличчя" width="344" height="456" loading="lazy">
+              <h3 class="procedure-card__title">Очищення обличчя</h3>
+            </li>
+          </ul>
+
+          <button class="procedures__arrow" type="button" aria-label="Наступна процедура">
+            <svg width="44" height="44" aria-hidden="true" focusable="false">
+              <use href="./images/icons.svg#icon-arrow-right"></use>
+            </svg>
+          </button>
+        </div>
+
+        <ul class="procedures__dots">
+          <li>
+            <button class="procedures__dot procedures__dot--active" type="button" aria-label="Слайд 1"
+              aria-current="true"></button>
+          </li>
+          <li><button class="procedures__dot" type="button" aria-label="Слайд 2"></button></li>
+          <li><button class="procedures__dot" type="button" aria-label="Слайд 3"></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+      <div class="container contacts__container">
+        <h2 class="section-title section-title--centered">
+          Як нас <span class="section-title__accent">знайти</span>
+        </h2>
+
+        <div class="contacts__content">
+          <iframe class="section__map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2540.939879501761!2d30.515553977510844!3d50.44222048795461!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4cef8b5f6338d%3A0x25c7f06ad686451c!2z0LHRg9C7LiDQotCw0YDQsNGB0LAg0KjQtdCy0YfQtdC90LrQviwgNSwg0JrQuNC10LIsIDAyMDAw!5e0!3m2!1sru!2sua!4v1797522695979!5m2!1sru!2sua"
+            width="605" height="481" allowfullscreen="" alt="Карта розташування клініки: Київ, вул. Тараса Шевченка 5"
+            loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+          <form class="contacts__form" action="#" method="post">
+            <h3 class="contacts__form-title">
+              Запишіться <span class="contacts__form-title-accent">безкоштовно</span> та отримайте подарунок
+            </h3>
+
+            <div class="contacts__fields">
+              <label class="visually-hidden" for="user-name">Ваше ім'я та прізвище</label>
+              <input class="contacts__input" type="text" id="user-name" name="user-name"
+                placeholder="Ваше ім'я та прізвище" autocomplete="name" required>
+
+              <label class="visually-hidden" for="user-tel">Ваш номер телефону</label>
+              <input class="contacts__input" type="tel" id="user-tel" name="user-tel" placeholder="Ваш номер телефону"
+                autocomplete="tel" required>
+
+              <label class="visually-hidden" for="user-email">Ваша електронна пошта</label>
+              <input class="contacts__input" type="email" id="user-email" name="user-email"
+                placeholder="Ваша електронна пошта" autocomplete="email">
+            </div>
+
+            <div class="contacts__submit">
+              <button class="button contacts__button" type="submit">Записатись безкоштовно</button>
+              <p class="contacts__terms">
+                Натискаючи на кнопку я погоджуюсь
+                <a class="contacts__terms-link" href="#">з політикою конфіденційності</a>
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__container">
+      <a class="logo footer__logo" href="./index.html" aria-label="Beauty Zone — на головну">Beauty Zone</a>
+
+      <nav class="footer__nav" aria-label="Меню у футері">
+        <ul class="footer__nav-list">
+          <li><a class="footer__link" href="#about">Про нас</a></li>
+          <li><a class="footer__link" href="#why-us">Чому ми</a></li>
+          <li><a class="footer__link" href="#procedures">Наші процедури</a></li>
+          <li><a class="footer__link" href="#contacts">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__contacts">
+        <address class="footer__address">
+          <a class="footer__link" href="tel:+380960000007">+ 38 (096) 000 00 07</a>
+          <a class="footer__link" href="mailto:beautyzone@gmail.com">beautyzone@gmail.com</a>
+          <span class="footer__address-text">Україна, м. Київ, вул. Тараса Шевченка 5</span>
+        </address>
+
+        <ul class="footer__socials">
+          <li>
+            <a class="footer__social-link" href="tel:+380960000007" aria-label="Зателефонувати">
+              <svg width="42" height="42" aria-hidden="true" focusable="false">
+                <use href="./images/icons.svg#icon-phone-white"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="footer__social-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"
+              aria-label="Facebook">
+              <svg width="42" height="42" aria-hidden="true" focusable="false">
+                <use href="./images/icons.svg#icon-facebook-white"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="footer__social-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"
+              aria-label="Instagram">
+              <svg width="42" height="42" aria-hidden="true" focusable="false">
+                <use href="./images/icons.svg#icon-instagram-white"></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer__legal">
+        <a class="footer__link" href="#">Політика конфіденційності</a>
+        <p class="footer__copyright">&copy; 2022 Дані захищені</p>
+      </div>
+    </div>
+
+    <img class="footer__decor" src="./images/footer-bottles.png"
+      srcset="./images/footer-bottles.png 1x, ./images/footer-bottles@2x.png 2x" alt="" width="278" height="213"
+      loading="lazy">
+  </footer>
+
+  <div class="backdrop is-hidden">
+    <div class="modal">
+      <button class="modal-btn-close" type="button">Close</button>
+    </div>
+  </div>
+
+  <script src="./js/modal.js"></script>
+</body>
+
+</html>
